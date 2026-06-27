@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 210" role="img" aria-labelledby="title desc">
+  <title id="title">Veda Arya Vaidya Sala</title>
+  <desc id="desc">Veda Arya Vaidya Sala Ayurvedic hospital logo</desc>
+  <defs>
+    <linearGradient id="leafGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#009d4a"/>
+      <stop offset="0.45" stop-color="#7fc342"/>
+      <stop offset="1" stop-color="#159447"/>
+    </linearGradient>
+    <linearGradient id="vedaOrange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f9a11b"/>
+      <stop offset="1" stop-color="#e9811c"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(26 20)">
+    <circle cx="84" cy="84" r="78" fill="none" stroke="url(#leafGreen)" stroke-width="12"/>
+    <path d="M26 92c28 22 70 31 116 10-16 34-52 56-96 43C32 130 24 112 26 92Z" fill="url(#leafGreen)"/>
+    <path d="M42 116c34 8 69 6 100-13-28 34-62 45-100 13Z" fill="#fff"/>
+    <path d="M51 92c33-3 66-14 92-36-7 30-36 53-72 54-9-4-15-10-20-18Z" fill="url(#vedaOrange)"/>
+    <path d="M60 64c18 20 42 26 74 17-22 24-54 27-74-17Z" fill="url(#leafGreen)"/>
+    <path d="M76 54c18 9 35 9 53-2-8 18-29 24-53 2Z" fill="#fff"/>
+    <path d="M88 30c8 10 11 21 8 33 17-7 31-5 43 6 0-19-12-35-30-43-8 10-15 12-21 4Z" fill="url(#leafGreen)"/>
+    <path d="M91 125c14 4 27 4 41-2-9 17-21 27-37 32-10-8-17-18-22-31 6-1 12-1 18 1Z" fill="#fff"/>
+    <circle cx="31" cy="55" r="8" fill="url(#vedaOrange)"/>
+    <circle cx="51" cy="35" r="7" fill="url(#vedaOrange)"/>
+    <circle cx="78" cy="25" r="6" fill="url(#vedaOrange)"/>
+    <circle cx="107" cy="24" r="5" fill="url(#vedaOrange)"/>
+    <circle cx="131" cy="31" r="4" fill="url(#vedaOrange)"/>
+    <circle cx="93" cy="48" r="5" fill="#2ca94d"/>
+    <circle cx="103" cy="58" r="4" fill="url(#vedaOrange)"/>
+    <circle cx="84" cy="65" r="3.5" fill="url(#leafGreen)"/>
+    <circle cx="96" cy="73" r="3.5" fill="url(#vedaOrange)"/>
+  </g>
+
+  <g transform="translate(200 45)">
+    <text x="0" y="82" fill="url(#vedaOrange)" font-family="Georgia, 'Times New Roman', serif" font-size="94" font-weight="700" letter-spacing="3">VEDA</text>
+    <path d="M52 83C32 54 30 26 55 12c22-12 52 4 51 35-.2 29-26 58-50 94" fill="none" stroke="url(#vedaOrange)" stroke-width="7" stroke-linecap="round"/>
+    <text x="84" y="126" fill="#39a848" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="800" letter-spacing="1.5">ARYA VAIDYA SALA</text>
+    <text x="4" y="164" fill="#ee941e" font-family="Arial Narrow, Arial, sans-serif" font-size="22" font-weight="900" letter-spacing="1.2">TRUSTED AYURVEDIC CARE FOR MODERN LIVING</text>
+  </g>
+</svg>
